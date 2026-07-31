@@ -1,0 +1,16 @@
+{
+  "gos_postsubmit": [
+    {
+      "name": "GosCompatMapsScanTests"
+    },
+    {
+      "name": "GosCompatWebViewTests"
+    },
+    {
+      "name": "GosCompatDmaBufReleaseTests"
+    },
+    {
+      "name": "GosCompatWifiScanTimeoutTests"
+    }
+  ]
+}

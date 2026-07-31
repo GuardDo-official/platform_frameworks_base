@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2025 SecureOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <!-- Pocket Lock -->
+    <string name="pocket_mode_title">Режим \"В кармане\" включен</string>
+    <string name="pocket_mode_illustration_description">Иллюстрация телефона в кармане</string>
+    <string name="pocket_mode_instructions_header">Для использования телефона:</string>
+    <string name="pocket_mode_instruction_step1">1. Убедитесь, что синяя область (датчик приближения), показанная выше, не закрыта и не содержит грязи или пыли.</string>
+    <string name="pocket_mode_instruction_step2">2. Нажмите и удерживайте кнопку питания, чтобы выйти из карманного режима.</string>
+
+    <string name="notification_channel_other_users">Другие пользователи</string>
+    <string name="notification_channel_other_users_description">Скрытые уведомления с экранов блокировки других пользователей</string>
+    <string name="other_users_notification_title">Уведомление от <xliff:g id="app_name" example="Messages">%1$s</xliff:g> для <xliff:g id="username" example="Alice">%2$s</xliff:g></string>
+    <string name="other_users_notification_switch_user_action">Переключиться на <xliff:g id="username" example="Bob">%1$s</xliff:g></string>
+
+    <string name="bg_dexopt_notif_ch_title">Подготовка приложений</string>
+    <string name="bg_dexopt_notif_title">Подготовка приложений (%1$d из %2$d)</string>
+    <string name="bg_dexopt_notif_text">Телефон может работать медленнее, пока идёт подготовка</string>
+    <string name="bg_dexopt_completed_notif_ch_title">Подготовка приложений завершена</string>
+    <string name="bg_dexopt_completed_notif_title">Перезапустите приложения</string>
+    <string name="bg_dexopt_completed_notif_text">Приложения готовы к работе. Нажмите, чтобы применить улучшения</string>
+    <string name="notif_channel_exploit_protection">Защита устройства</string>
+    <string name="notif_text_tap_to_open_settings">Нажмите, чтобы открыть настройки</string>
+    <string name="notif_text_tap_to_see_details">Нажмите, чтобы узнать подробности</string>
+    <string name="notif_action_more_info">Подробнее</string>
+    <string name="notif_native_debug_title">%1$s пытался получить скрытый доступ к системе</string>
+    <string name="notif_ch_system_journal">Журнал событий</string>
+    <string name="process_crash_notif_title">Приложение %1$s неожиданно закрылось</string>
+    <string name="fsck_error_notif_title">Обнаружена проблема с хранилищем</string>
+    <string name="notif_memtag_crash_title">Обнаружена ошибка в приложении %1$s</string>
+    <string name="notif_hmalloc_crash_title">Обнаружена ошибка в приложении %1$s</string>
+    <string name="notif_memory_dcl_title">%1$s пытался запустить сторонний код через память</string>
+    <string name="notif_storage_dcl_title">%1$s пытался запустить сторонний код из хранилища</string>
+    <string name="usb_port_security_error_title">Неисправность функции безопасности порта USB-C</string>
+    <string name="notif_hide_carrier_info_title">%1$s пытался получить доступ к информации о операторе/SIM-карте</string>
+</resources>
